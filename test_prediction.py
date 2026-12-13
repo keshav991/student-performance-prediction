@@ -1,12 +1,15 @@
 import pandas as pd
 import numpy as np
 
-from src.prediction import predict_performance, model
 from src.feature_engineering import engineer_features
+from src.prediction import predict_performance, model
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
 
 
 df = pd.read_csv(
-    "data/processed/X_test_engineered.csv"
+    BASE_DIR / "data" / "processed" / "student_prepared" / "X_test_engineered.csv"
 )
 
 df = df.drop(columns=["row_id"])
