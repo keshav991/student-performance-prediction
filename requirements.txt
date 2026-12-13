@@ -1,11 +1,12 @@
 # Student Performance Prediction System - Dependencies
-# Generated from pyproject.toml with pinned versions for reproducibility
+# Versions verified in the local Python 3.12 environment
 # Python >=3.12 required
 
 # Core ML & Data Science
 scikit-learn==1.10.0
 pandas==3.1.2
 numpy==2.5.5
+scipy==1.18.1
 joblib==1.6.0
 
 # Web Framework
@@ -19,3 +20,4 @@ plotly==7.2.0
 # Development & Notebooks
 jupyter==1.1.1
 ipykernel==7.4.0
+ipywidgets==8.1.9
